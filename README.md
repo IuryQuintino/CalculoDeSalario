@@ -98,4 +98,5 @@ Ao chamar o método funcionario.ExibirDados(), o sistema invoca a implementaçã
 As informações de cada funcionário (Nome e SalarioBase) são protegidas dentro de cada objeto. O acesso a elas é feito através de propriedades públicas ({ get; set; }), que definem a interface de comunicação com o objeto.
 
 👨‍💻 Autor
-Feito por [Seu Nome Aqui].
+
+Feito por Iury Quintino Lucas.
