@@ -1,0 +1,14 @@
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\bin\Debug\net8.0\CalcSalario.exe
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\bin\Debug\net8.0\CalcSalario.deps.json
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\bin\Debug\net8.0\CalcSalario.runtimeconfig.json
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\bin\Debug\net8.0\CalcSalario.dll
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\bin\Debug\net8.0\CalcSalario.pdb
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.AssemblyInfoInputs.cache
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.AssemblyInfo.cs
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.csproj.CoreCompileInputs.cache
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.dll
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\refint\CalcSalario.dll
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.pdb
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\CalcSalario.genruntimeconfig.cache
+C:\Users\CEET GIUSEPPE ALTOE\Documents\Iury\CalcSalario\CalcSalario\obj\Debug\net8.0\ref\CalcSalario.dll
